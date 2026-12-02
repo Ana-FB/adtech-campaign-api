@@ -13,6 +13,12 @@ API REST de demostración para consultar campañas y métricas publicitarias. De
 
 Las rutas protegidas requieren el encabezado `X-API-Key`.
 
+## Origen de los datos
+
+Esta API utiliza datos simulados para representar campañas y métricas publicitarias. Los genera la propia aplicación en memoria: no consulta una base de datos ni conserva cambios entre reinicios.
+
+El objetivo es ofrecer una fuente HTTP de prueba para practicar el consumo de una API y la ingesta de datos en el pipeline de ingeniería de datos. Las métricas no representan resultados reales de campañas.
+
 ## Tecnologías
 
 - Python
