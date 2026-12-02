@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 # AdTech Campaign API
 
 API REST de demostración para consultar campañas y métricas publicitarias. Desarrollada con FastAPI y protegida con API key.
